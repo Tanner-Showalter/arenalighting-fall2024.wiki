@@ -1,5 +1,5 @@
 # Optimization
-## Performance Measurements
+## Performance Measurements 9/16/2024
 **PC Specs:**
 GPU: 3070ti 
 
