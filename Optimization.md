@@ -10,7 +10,7 @@ RAM: 32gb 3600mhz
 | Camera View  | Lights off FPS | Lights on FPS | Lights on Performance Mode | All LED Effects |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Dynamic Aerial View   | 60 | 32 | 80 | 15 |
-| Freelook   | 60-250 Depends on # of objects in view   | 30-120 Depends on # of objects in view   | 15   | 15 |
+| Freelook   | 60-250 Depends on # of objects in view   | 30-120 Depends on # of objects in view   | 90   | 15 |
 | Fixed Angle: Default   | 120 | 90 | 180 | 15 |
 | Fixed Angle: Lower Deck   | 300 | 270   | 400   | 15 |
 | Fixed Angle: Upper Deck   | 300 | 270  | 400   | 15 |
